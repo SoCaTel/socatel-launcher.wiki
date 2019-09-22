@@ -1,3 +1,3 @@
 Welcome to the SoCaTel launcher wiki!
 
-* VM setup
+* [VM Setup](https://github.com/ozwillo/socatel-launcher/wiki/VM-Setup)
